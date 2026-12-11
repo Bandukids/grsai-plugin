@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+grsai-output/
+.DS_Store
+Thumbs.db
+.env
+config.json

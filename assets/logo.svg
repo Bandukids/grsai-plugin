@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="g-bg" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="52%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="g-spark" x1="40" y1="28" x2="92" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+  </defs>
+  <!-- ~11% outer margin (14px on 128px canvas) -->
+  <rect x="14" y="14" width="100" height="100" rx="26" fill="url(#g-bg)"/>
+  <rect x="15.5" y="15.5" width="97" height="97" rx="24.5" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="3"/>
+  <!-- Stylized aperture / frame + four-point generation spark -->
+  <path d="M64 31C65.8 47.2 76.8 58.2 93 60C76.8 61.8 65.8 72.8 64 89C62.2 72.8 51.2 61.8 35 60C51.2 58.2 62.2 47.2 64 31Z" fill="url(#g-spark)"/>
+  <!-- Play triangle accent for video + dot for image -->
+  <circle cx="42" cy="86" r="6" fill="#FFFFFF" fill-opacity="0.92"/>
+  <path d="M80 79.5L92 86L80 92.5V79.5Z" fill="#FFFFFF" fill-opacity="0.92"/>
+</svg>

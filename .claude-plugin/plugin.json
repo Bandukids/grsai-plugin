@@ -1,0 +1,23 @@
+{
+  "name": "grsai",
+  "version": "2.0.0",
+  "description": "Generate and edit images & videos via Grsai relay: Nano Banana 3 (layer split & native transparency), GPT Image 2.6 (PNG/GIF/SVG), HappyWan (45s), Wan 3.0 (30s), MiniMax H3, and Agnes Video 2.5 (2K).",
+  "author": {
+    "name": "Bandukids",
+    "url": "https://github.com/Bandukids"
+  },
+  "homepage": "https://grsai.ai/zh/models",
+  "repository": "https://github.com/Bandukids/grsai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "grsai",
+    "nano-banana-3",
+    "gpt-image-2.6",
+    "happywan",
+    "wan-3.0",
+    "minimax-h3",
+    "agnes-video",
+    "image-generation",
+    "video-generation"
+  ]
+}

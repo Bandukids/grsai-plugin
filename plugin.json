@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "grsai",
+  "displayName": "Grsai",
+  "version": "2.0.0",
+  "description": "使用 Grsai 中转站生成与编辑图片和视频：覆盖 Nano Banana 3、GPT Image 2.6（PNG/GIF/SVG）与 HappyWan、Wan 3.0、MiniMax H3、Agnes Video 2.5，内置实时同步、状态预检与免费余额查询。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "用 nano-banana-3 生成一张透明背景的赛博朋克贴纸",
+    "用 happywan 生成一段 15 秒电影感雨夜科幻短片，带中文对白和环境音效",
+    "检查我的 Grsai API Key 余额和当前各模型的在线状态"
+  ],
+  "author": {
+    "name": "Bandukids",
+    "url": "https://github.com/Bandukids"
+  },
+  "homepage": "https://grsai.ai/zh/models",
+  "repository": "https://github.com/Bandukids/grsai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "grsai",
+    "image-generation",
+    "video-generation",
+    "nano-banana",
+    "gpt-image",
+    "happywan",
+    "wan-3",
+    "minimax-h3"
+  ]
+}

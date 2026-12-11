@@ -1,0 +1,311 @@
+{
+  "version": "2026-12-11",
+  "source": "https://grsai.ai/zh/models + https://grsai.ai/zh/announcements + POST /client/serverGrsai/getModelListV2",
+  "image": {
+    "families": [
+      {
+        "family": "nano-banana",
+        "menu": "Nano Banana（Google Gemini 图像系列）",
+        "notes": "首选比例 auto/1:1/16:9/9:16/4:3/3:4/3:2/2:3/5:4/4:5/21:9；2/3 系列支持更多极端比例（如 1:4/4:1/1:8/8:1）。分辨率用 imageSize=1K/2K/4K（不支持 8K）。nano-banana-3 支持通过提示词控制图层拆分与原生 PNG 透明背景（拆分多图以数组返回、按单次调用计费）。旧模型 nano-banana（香蕉1）已下架。",
+        "models": [
+          {
+            "id": "nano-banana-3",
+            "name": "Nano Banana 3（最新旗舰，1K/2K/4K，支持提示词图层拆分与原生 PNG 透明背景）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "nano-banana-2.1",
+            "name": "Nano Banana 2.1（1K/2K/4K，综合稳定性好）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "nano-banana-2",
+            "name": "Nano Banana 2（gemini-3.1-flash-image-preview，1K/2K/4K）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "nano-banana-pro",
+            "name": "Nano Banana Pro（gemini-3-pro-image-preview，1K/2K/4K，复杂画面与细节）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "nano-banana-2-cl",
+            "name": "Nano Banana 2 CL 稳定通道（仅 1K，违规不返还）",
+            "status": "active",
+            "resolutions": [
+              "1K"
+            ]
+          },
+          {
+            "id": "nano-banana-2-2k-cl",
+            "name": "Nano Banana 2 2K CL 稳定通道（仅 2K，违规不返还）",
+            "status": "active",
+            "resolutions": [
+              "2K"
+            ]
+          },
+          {
+            "id": "nano-banana-2-4k-cl",
+            "name": "Nano Banana 2 4K CL 稳定通道（仅 4K，违规不返还）",
+            "status": "active",
+            "resolutions": [
+              "4K"
+            ]
+          },
+          {
+            "id": "nano-banana-2-lite",
+            "name": "Nano Banana 2 Lite（gemini-3.1-flash-lite-image 轻量版）",
+            "status": "maintenance",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "nano-banana-fast",
+            "name": "Nano Banana 极速特价版（底层 gemini-3.1-flash-lite-image）",
+            "status": "maintenance",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "nano-banana-pro-cl",
+            "name": "Nano Banana Pro CL 通道（仅 1K，违规不返还）",
+            "status": "maintenance",
+            "resolutions": [
+              "1K"
+            ]
+          },
+          {
+            "id": "nano-banana-pro-vip",
+            "name": "Nano Banana Pro VIP 高成本通道（1K/2K，违规不返还）",
+            "status": "maintenance",
+            "resolutions": [
+              "1K",
+              "2K"
+            ]
+          },
+          {
+            "id": "nano-banana-pro-4k-vip",
+            "name": "Nano Banana Pro 4K VIP 高成本通道（4K，违规不返还）",
+            "status": "maintenance",
+            "resolutions": [
+              "4K"
+            ]
+          }
+        ]
+      },
+      {
+        "family": "gpt-image",
+        "menu": "GPT Image（OpenAI gpt-image-2 / 2.5 / 2.6 系列）",
+        "notes": "gpt-image-2/2.5/2.6 仅 1K，支持比例或像素值，quality=auto；vip/flare/sunburst 只支持像素值（不收比例），可 1-4K 自定义（最长边 ≤3840、两边为 16 的倍数、长短边比 ≤3:1），quality=auto/low/medium/high（2.6 系列不支持 xhigh/max）。支持 background=transparent；2.6 系列支持 outputFormat=png/gif/svg（svg 仅 gpt-image-2.6，2.6-flare/sunburst 支持 png/gif）。",
+        "models": [
+          {
+            "id": "gpt-image-2.6",
+            "name": "GPT Image 2.6（最新标准 1K，支持透明背景与 png/gif/svg）",
+            "status": "active",
+            "resolutions": [
+              "1K"
+            ]
+          },
+          {
+            "id": "gpt-image-2.6-flare",
+            "name": "GPT Image 2.6 Flare（1-4K 像素，quality=low/medium/high，支持透明背景与 gif）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "gpt-image-2.6-sunburst",
+            "name": "GPT Image 2.6 Sunburst（2.6 旗舰 1-4K 像素，quality=low/medium/high，支持透明背景与 gif）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "gpt-image-2.5",
+            "name": "GPT Image 2.5（标准 1K）",
+            "status": "active",
+            "resolutions": [
+              "1K"
+            ]
+          },
+          {
+            "id": "gpt-image-2.5-flare",
+            "name": "GPT Image 2.5 Flare（1-4K 像素，支持透明背景）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "gpt-image-2.5-sunburst",
+            "name": "GPT Image 2.5 Sunburst（1-4K 高质量，支持透明背景）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          },
+          {
+            "id": "gpt-image-2",
+            "name": "GPT Image 2（标准 1K）",
+            "status": "active",
+            "resolutions": [
+              "1K"
+            ]
+          },
+          {
+            "id": "gpt-image-2-vip",
+            "name": "GPT Image 2 VIP（1-4K 像素，支持透明背景）",
+            "status": "active",
+            "resolutions": [
+              "1K",
+              "2K",
+              "4K"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "video": {
+    "models": [
+      {
+        "id": "happywan",
+        "name": "HappyWan（长视频多模态旗舰，2-45 秒，官方直连免排队）",
+        "status": "active",
+        "resolutions": [
+          "480p",
+          "720p",
+          "1080p"
+        ],
+        "durations": "2-45 秒",
+        "duration_min": 2,
+        "duration_max": 45,
+        "ratios": [
+          "16:9",
+          "9:16",
+          "1:1",
+          "4:3",
+          "3:4",
+          "21:9",
+          "auto"
+        ],
+        "max_images": 50,
+        "max_videos": 10,
+        "max_audios": 10,
+        "supports_first_last_frame": true,
+        "notes": "与 wan-3.0 接口完全一致；首尾帧（firstFrame/lastFrame）不可与参考图/视频/音频同时使用；参考视频与参考音频各自总时长 ≤45 秒；参考视频按 输入秒数×生成分辨率单价 叠加计费。"
+      },
+      {
+        "id": "wan-3.0",
+        "name": "Wan 3.0（多模态直连视频，2-30 秒，官方直连免排队）",
+        "status": "active",
+        "resolutions": [
+          "480p",
+          "720p",
+          "1080p"
+        ],
+        "durations": "2-30 秒",
+        "duration_min": 2,
+        "duration_max": 30,
+        "ratios": [
+          "16:9",
+          "9:16",
+          "1:1",
+          "4:3",
+          "3:4",
+          "21:9",
+          "auto"
+        ],
+        "max_images": 10,
+        "max_videos": 10,
+        "max_audios": 5,
+        "supports_first_last_frame": true,
+        "notes": "支持参考图、首尾帧、参考音频、参考视频；首尾帧不可与参考图/视频/音频同时使用；参考视频与生成视频同价按秒计费。"
+      },
+      {
+        "id": "minimax-h3",
+        "name": "MiniMax H3（带中文对白/口型/音效电影感视频，1-15 秒）",
+        "status": "maintenance",
+        "resolutions": [
+          "480p",
+          "768p",
+          "1080p"
+        ],
+        "durations": "1-15 秒（1080p 最长 10 秒）",
+        "duration_min": 1,
+        "duration_max": 15,
+        "ratios": [
+          "portrait",
+          "landscape"
+        ],
+        "max_images": 9,
+        "max_videos": 0,
+        "max_audios": 3,
+        "supports_first_last_frame": true,
+        "notes": "promptSkill 默认 true（自动优化提示词，可用 --no-prompt-skill 关闭）；支持中文对白、口型同步、音效设计与首尾帧；不支持参考视频。"
+      },
+      {
+        "id": "agnes-video-2.5",
+        "name": "Agnes Video 2.5（多画幅/最高 2K 短视频，4-12 秒）",
+        "status": "active",
+        "resolutions": [
+          "720p",
+          "1080p",
+          "2k"
+        ],
+        "durations": "4-12 秒",
+        "duration_min": 4,
+        "duration_max": 12,
+        "ratios": [
+          "16:9",
+          "9:16",
+          "21:9",
+          "4:3",
+          "1:1",
+          "3:4"
+        ],
+        "max_images": 5,
+        "max_videos": 3,
+        "max_audios": 3,
+        "supports_first_last_frame": true,
+        "notes": "支持 720p/1080p/2k、参考图、首尾帧、参考音频与参考视频；首尾帧与参考素材互斥；参考视频与生成视频同价按秒计费。"
+      }
+    ]
+  }
+}

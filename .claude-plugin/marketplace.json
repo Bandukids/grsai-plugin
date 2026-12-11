@@ -1,0 +1,19 @@
+{
+  "name": "grsai-plugin",
+  "owner": {
+    "name": "Bandukids",
+    "url": "https://github.com/Bandukids"
+  },
+  "metadata": {
+    "description": "Grsai image & video generation plugin for Antigravity, Claude Code, Gemini CLI, Codex, Cursor, and DeepSeek Harness (DSH).",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "grsai",
+      "description": "Generate and edit images & videos via Grsai relay (Nano Banana 3, GPT Image 2.6, HappyWan, Wan 3.0, MiniMax H3, Agnes Video 2.5) with live model sync, maintenance preflight, and free key/quota checks.",
+      "version": "2.0.0",
+      "source": "./"
+    }
+  ]
+}

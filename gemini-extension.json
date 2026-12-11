@@ -1,0 +1,5 @@
+{
+  "name": "grsai",
+  "version": "2.0.0",
+  "description": "Generate and edit images & videos via Grsai relay (Nano Banana 3, GPT Image 2.6, HappyWan, Wan 3.0, MiniMax H3, Agnes Video 2.5) with zero Python dependencies."
+}
